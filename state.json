@@ -1,12 +1,12 @@
 {
   "_initialized": true,
   "BTC_15m": {
-    "status": "NORMAL",
-    "candle_time": 1796102100000
+    "status": "OVERBOUGHT",
+    "candle_time": 1796112000000
   },
   "ETH_15m": {
-    "status": "NORMAL",
-    "candle_time": 1796103000000
+    "status": "OVERBOUGHT",
+    "candle_time": 1796112000000
   },
   "BTC_1h": {
     "status": "NORMAL",
