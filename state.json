@@ -2,7 +2,7 @@
   "_initialized": true,
   "BTC_15m": {
     "status": "OVERSOLD",
-    "candle_time": 1796273100000
+    "candle_time": 1796279400000
   },
   "ETH_15m": {
     "status": "OVERSOLD",
@@ -13,7 +13,7 @@
     "candle_time": 1796274000000
   },
   "ETH_1h": {
-    "status": "OVERSOLD",
+    "status": "NORMAL",
     "candle_time": 1796277600000
   },
   "ETH_4h": {
