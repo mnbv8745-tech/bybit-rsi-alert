@@ -21,7 +21,7 @@
     "candle_time": 1796299200000
   },
   "BTC_4h": {
-    "status": "OVERSOLD",
+    "status": "NORMAL",
     "candle_time": 1796385600000
   },
   "ETH_1d": {
