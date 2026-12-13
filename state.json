@@ -1,20 +1,20 @@
 {
   "_initialized": true,
   "BTC_15m": {
-    "status": "NORMAL",
-    "candle_time": 1797089400000
+    "status": "OVERBOUGHT",
+    "candle_time": 1797138000000
   },
   "ETH_15m": {
     "status": "OVERBOUGHT",
     "candle_time": 1797137100000
   },
   "BTC_1h": {
-    "status": "NORMAL",
-    "candle_time": 1797001200000
+    "status": "OVERBOUGHT",
+    "candle_time": 1797138000000
   },
   "ETH_1h": {
-    "status": "NORMAL",
-    "candle_time": 1796835600000
+    "status": "OVERBOUGHT",
+    "candle_time": 1797138000000
   },
   "ETH_4h": {
     "status": "NORMAL",
@@ -30,6 +30,6 @@
   },
   "BTC_1d": {
     "status": "OVERSOLD",
-    "candle_time": 1796860800000
+    "candle_time": 1797120000000
   }
 }
