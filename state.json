@@ -9,11 +9,11 @@
     "candle_time": 1798202700000
   },
   "BTC_1h": {
-    "status": "OVERBOUGHT",
+    "status": "NORMAL",
     "candle_time": 1798203600000
   },
   "ETH_1h": {
-    "status": "OVERBOUGHT",
+    "status": "NORMAL",
     "candle_time": 1798203600000
   },
   "ETH_4h": {
