@@ -5,8 +5,8 @@
     "candle_time": 1798279200000
   },
   "ETH_15m": {
-    "status": "NORMAL",
-    "candle_time": 1798260300000
+    "status": "OVERBOUGHT",
+    "candle_time": 1798308000000
   },
   "BTC_1h": {
     "status": "NORMAL",
