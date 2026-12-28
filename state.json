@@ -9,8 +9,8 @@
     "candle_time": 1798424100000
   },
   "BTC_1h": {
-    "status": "NORMAL",
-    "candle_time": 1798203600000
+    "status": "OVERSOLD",
+    "candle_time": 1798423200000
   },
   "ETH_1h": {
     "status": "NORMAL",
