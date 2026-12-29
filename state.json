@@ -2,11 +2,11 @@
   "_initialized": true,
   "BTC_15m": {
     "status": "NORMAL",
-    "candle_time": 1798506000000
+    "candle_time": 1798507800000
   },
   "ETH_15m": {
     "status": "NORMAL",
-    "candle_time": 1798506900000
+    "candle_time": 1798507800000
   },
   "BTC_1h": {
     "status": "NORMAL",
